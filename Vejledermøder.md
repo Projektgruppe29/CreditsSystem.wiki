@@ -1,4 +1,4 @@
-# Vejledermøde referat 28/04 2020
+## Vejledermøde referat 28/04 2020
 
 * Static vs non-static: Main metoder er statisk, den eksisterer selvom der ikke er instantieret noget objekt for klassen den er indeholdt i. Når en metode ikke er static, kan den kun tilgås gennem objekter fra den klasse.
 * Vejleder foreslår vi afholder et gruppemøde fredag efter tællende aktivitet i CPS? Lægge en plan for sprint 2.
