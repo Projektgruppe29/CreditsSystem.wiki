@@ -1,3 +1,26 @@
+## Vejledermøde referat 26/05 2020
+
+* Referencer: bare hav liste over ting vi referer til
+* Tal med referencer nummer og forfatternavn , udgivelsesår, publisher, Url med sidste anvendelsesdato
+* Referencer med firkantet parentes [andersen & jørgensen], [andersen et.al]
+* Figurnummer, tabelnummer, billedtekst (forklarende til at figuren forstås ud fra billedteksten), Antal sider: 
+
+* Skriv i læsevejledning at alt taget fra inceptionsdokumentet er skrevet med kursiv.
+* Hvis der er ændringer fra inceptionsdokumenet, gør opmærksom på ændringer.
+* Når man laver en indledning, starter man med at ”sælge” sin løsning med et aktuelt problem, eventuelt tage den fra inceptionsdokumentet, marker med kursiv.
+* Hvis vi ikke bruger inceptionsdokumentet, bør vi skrive i læsvejledningen at rapporten er en direkte efterfølger til inceptionsdokumentet.
+* Kun uddybende teori hvis det efterfølges af hvordan det så er blevet brugt.
+* Scrum definitioner, få styr på dem.  Kigge på ting samme = refinement.
+* Scrum board = story
+* Backlog items = use cases (fordi det er blandet med unified process)
+* Scrum master = en person der har styr på at alle ved hvad scrum er
+* Product owner = har ansvaret for at prioritere for hvad der skal løses i prioriteter. Hvis product owneren laver et godt stykke arbejde, kan folk bare tage arbejdsopgave fra toppen af listen.
+* TEST
+Spørg dem om hvad de synes, skriv det ned og skriv det i testafsnittet.
+
+
+
+
 ## Vejledermøde referat 28/04 2020
 
 * Static vs non-static: Main metoder er statisk, den eksisterer selvom der ikke er instantieret noget objekt for klassen den er indeholdt i. Når en metode ikke er static, kan den kun tilgås gennem objekter fra den klasse.
