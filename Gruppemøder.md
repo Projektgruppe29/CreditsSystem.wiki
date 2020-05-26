@@ -20,6 +20,8 @@ Her er gruppens referater fra hvert møde. De er sorteret sådan at det nyeste r
 
 #Gruppemøde 07-04-2020
 
+#Gruppemøde 31-03-2020
+
 #Gruppemøde 24-03-2020
 
 #Gruppemøde 17-03-2020
